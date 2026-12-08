@@ -4,7 +4,7 @@ name: LeetCode Auto Sync
 on:
   workflow_dispatch:
   schedule:
-    - cron: '*/30 * * * *'
+    - cron: '*/5 * * * *'
 permissions:
   contents: write
 
